@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clinical notes: results</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Public+Sans:wght@400&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  body { background:#FAF6EE; color:#2F2A24; font-family:"Public Sans", sans-serif; margin:40px; }
+  h1 { font-family:"Space Grotesk", sans-serif; }
+  .chart { max-width:640px; margin-bottom:48px; }
+  .note { color:#6B6257; font-size:14px; }
+    .cards { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:40px; }
+  .card { background:#FFFFFF; border:1px solid #E4DCCD; border-radius:12px; padding:16px 20px; min-width:140px; }
+  .num { font-family:"Space Grotesk", sans-serif; font-size:30px; color:#8C5226; }
+  .lbl { color:#6B6257; font-size:13px; }
+    h2 { font-family:"Space Grotesk", sans-serif; font-size:18px; margin-top:8px; }
+  table { border-collapse:collapse; margin-bottom:40px; background:#FFFFFF; }
+  th, td { border:1px solid #E4DCCD; padding:6px 14px; text-align:left; }
+  th { background:#F4E0CC; }
+</style>
+</head>
+<body>
+<h1>Clinical notes: results</h1>
+<p class="note">21 synthetic clinical notes, extracted with Python. Data are made up.</p>
+<div class="cards">
+  <div class="card"><div class="num">21</div><div class="lbl">patients</div></div>
+  <div class="card"><div class="num">40.5</div><div class="lbl">average age (years)</div></div>
+  <div class="card"><div class="num">19 to 80</div><div class="lbl">age range (years)</div></div>
+  <div class="card"><div class="num">33.3%</div><div class="lbl">with a known allergy</div></div>
+</div>
+<div class="chart"><canvas id="smoking"></canvas></div>
+<div class="chart"><canvas id="allergy"></canvas></div>
+<div class="chart"><canvas id="allergens"></canvas></div>
+<div class="chart"><canvas id="age_smoking"></canvas></div>
+<div class="chart"><canvas id="age_groups"></canvas></div>
+<div class="chart"><canvas id="sex"></canvas></div>
+<h2>Smokers with a known allergy</h2>
+<table><tr><th>Patient</th><th>Age</th><th>Allergen</th></tr><tr><td>6</td><td>25</td><td>penicillin</td></tr><tr><td>14</td><td>37</td><td>penicillin</td></tr></table>
+<h2>Patients over 50</h2>
+<table><tr><th>Patient</th><th>Age</th><th>Sex</th></tr><tr><td>10</td><td>80</td><td>M</td></tr><tr><td>12</td><td>70</td><td>F</td></tr><tr><td>1</td><td>64</td><td>F</td></tr><tr><td>8</td><td>55</td><td>F</td></tr><tr><td>2</td><td>51</td><td>M</td></tr></table>
+<script>
+Chart.defaults.font.family = "Public Sans";
+Chart.defaults.color = "#2F2A24";
+new Chart(document.getElementById("smoking"), {
+  type: "bar",
+  data: { labels: ["Smoker", "Former smoker", "Non-smoker"],
+           datasets: [{ label: "Women", data: [2, 3, 7], backgroundColor: "#C9A03D" },
+                      { label: "Men", data: [5, 2, 2], backgroundColor: "#1D5560" }] },
+  options: { plugins: { title: { display: true, text: "Smoking status by sex" } } }
+});
+new Chart(document.getElementById("allergy"), {
+  type: "bar",
+  data: { labels: ["Allergy", "No allergy", "Not recorded"],
+           datasets: [{ label: "Patients", data: [7, 9, 5], backgroundColor: ["#B87333", "#8FA889", "#E4DCCD"] }] },
+  options: { plugins: { title: { display: true, text: "Allergy status" }, legend: { display: false } } }
+});
+
+new Chart(document.getElementById("allergens"), {
+  type: "bar",
+  data: { labels: ["penicillin", "naproxen", "acetylsalicylic acid (aspirin)"],
+           datasets: [{ label: "Patients", data: [5, 1, 1], backgroundColor: "#B87333" }] },
+  options: { indexAxis: "y", plugins: { title: { display: true, text: "Allergens" }, legend: { display: false } } }
+});
+new Chart(document.getElementById("age_smoking"), {
+  type: "bar",
+  data: { labels: ["Smoker", "Former smoker", "Non-smoker"],
+           datasets: [{ label: "Average age (years)", data: [37.0, 51.0, 37.3], backgroundColor: "#8FA889" }] },
+  options: { plugins: { title: { display: true, text: "Average age by smoking status" }, legend: { display: false } } }
+});
+new Chart(document.getElementById("age_groups"), {
+  type: "bar",
+  data: { labels: ["18-29", "30-49", "50+"],
+           datasets: [{ label: "Patients", data: [5, 11, 5], backgroundColor: "#1D5560" }] },
+  options: { plugins: { title: { display: true, text: "Patients by age group" }, legend: { display: false } } }
+});
+new Chart(document.getElementById("sex"), {
+  type: "bar",
+  data: { labels: ["Women (n = 12)", "Men (n = 9)"],
+           datasets: [{ label: "Average age (years)", data: [40.4, 40.6], backgroundColor: ["#C9A03D", "#1D5560"] }] },
+  options: { plugins: { title: { display: true, text: "Average age by sex" }, legend: { display: false } } }
+});
+
+</script>
+</body>
+</html>

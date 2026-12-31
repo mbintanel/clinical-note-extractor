@@ -1,0 +1,21 @@
+64-year-old woman, smoker, type 2 diabetes. Denies allergies. Treated with metformin.
+51-year-old man, former smoker, hypertension. Penicillin allergy.
+38-year-old woman, non-smoker. No significant medical history.
+20-year-old woman, smoker, congenital heart disease. Denies allergies. Treated with losartan.
+40-year-old man, non-smoker. No significant medical history.
+25-year-old man, smoker. Penicillin allergy.
+43-year-old woman, former smoker, depression. Denies allergies. Treated with diazepam.
+55-year-old woman, former smoker. No significant medical history.
+35-year-old woman, non-smoker, endometriosis. Denies allergies. Treated with naproxen.
+80-year-old man, former smoker, Alzheimer’s disease. Allergy to acetylsalicylic acid (aspirin). Treated with donepezil.
+19-year-old man, non-smoker, osteosarcoma. Denies allergies. Treated with neoadjuvant chemotherapy.
+70-year-old woman, non-smoker, osteoarthritis. Denies allergies. Treated with ibuprofen.
+46-year-old man, smoker. No significant medical history.
+37-year-old man, smoker, schizophrenia. Penicillin allergy. Treated with olanzapine.
+26-year-old woman, former smoker, Sjögren’s syndrome. Naproxen allergy. Treated with methotrexate.
+32-year-old woman, non-smoker. No significant medical history.
+30-year-old man, smoker, ulcerative colitis. Denies allergies. No pharmacological treatment.
+33-year-old woman, non-smoker, acute appendicitis. Penicillin allergy. No pharmacological treatment.
+22-year-old woman, non-smoker, gastritis. Denies allergies. Treated with omeprazole.
+37-year-old man, smoker, syphilis. Denies allergies. Treated with doxycycline.
+47-year-old woman, non-smoker, chlamydia. Penicillin allergy. Treated with doxycycline.

@@ -1,0 +1,22 @@
+patient,age,sex,smoker,allergy,allergen
+1,64,F,yes,no,
+2,51,M,former,yes,penicillin
+3,38,F,no,unknown,
+4,20,F,yes,no,
+5,40,M,no,unknown,
+6,25,M,yes,yes,penicillin
+7,43,F,former,no,
+8,55,F,former,unknown,
+9,35,F,no,no,
+10,80,M,former,yes,acetylsalicylic acid (aspirin)
+11,19,M,no,no,
+12,70,F,no,no,
+13,46,M,yes,unknown,
+14,37,M,yes,yes,penicillin
+15,26,F,former,yes,naproxen
+16,32,F,no,unknown,
+17,30,M,yes,no,
+18,33,F,no,yes,penicillin
+19,22,F,no,no,
+20,37,M,yes,no,
+21,47,F,no,yes,penicillin
